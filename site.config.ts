@@ -13,7 +13,7 @@ export const site: SiteConfig = {
     colors: { accent: "#1f4e6b" },
   },
   logo: "/images/logo.jpg",
-  showNameWithLogo: false,
+  showNameWithLogo: true,
 
   hero: {
     eyebrow: "Custom cakes in Brampton",
